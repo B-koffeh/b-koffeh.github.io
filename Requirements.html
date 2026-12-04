@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How Well Do You Know Me?</title>
+    <link rel="icon" href="images/OIP (1).png" type="image/x-icon" />
+    <link href="css/base.css" rel="stylesheet" />
+    <link href="css/index.css" rel="stylesheet" />
+</head>
+
+<body class="requirements-page">
+    <nav class="navbar">
+        <a href="index.html"> <img src="images/OIP (1).png" alt="logo" width="50" height="50"> </a>
+        <ul class="navcontainer">
+            <li class="underline"><a href="index.html">Home </a></li>
+            <li class="underline"><a href="aboutme.html">About Me </a></li>
+            <li class="underline"><a href="soccer.html">Soccer</a></li>
+            <li class="underline"><a href="Hobbies.html">Hobbies</a></li>
+            <li class="underline"><a href="Requirements.html">Requirements</a></li>
+        </ul>
+    </nav>
+
+    <main class="form-wrapper">
+        <section class="shows-table-card" aria-labelledby="best-shows-title">
+            <h2 id="best-shows-title">My Best Shows</h2>
+            <table class="shows-table">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Show</th>
+                        <th>Genre</th>
+                        <th>Seasons</th>
+                        <th>Years</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Chad Powers</td>
+                        <td>Comedy/Sports</td>
+                        <td>1</td>
+                        <td>2025</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Stranger Things</td>
+                        <td>Sci-Fi</td>
+                        <td>5</td>
+                        <td>2016-2025</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Ozark</td>
+                        <td rowspan="2">Crime Drama</td>
+                        <td>4</td>
+                        <td>2017-2022</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Breaking Bad</td>
+                        <td>5</td>
+                        <td>2008-2013</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Suits</td>
+                        <td>Legal Drama</td>
+                        <td>9</td>
+                        <td>2011-2019</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Outer Banks</td>
+                        <td>Adventure</td>
+                        <td>4</td>
+                        <td>2020-2024</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="5">6 of my favorite shows</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+    
+
+        <form class="quiz-card" id="about-me-quiz">
+            <header class="quiz-header">
+                <h1>How Well Do You Know Me?</h1>
+                <p>Answer these two questions about me.</p>
+            </header>
+
+            <fieldset class="quiz-question">
+                <legend>1. What is my eye color?</legend>
+                <label><input type="radio" name="eye-color" value="brown" required /> Brown</label>
+                <label><input type="radio" name="eye-color" value="blue" /> Blue</label>
+                <label><input type="radio" name="eye-color" value="green" /> Green</label>
+                <label><input type="radio" name="eye-color" value="hazel" /> Hazel</label>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+                <legend>2. How tall am I?</legend>
+                <label><input type="radio" name="height" value="5'7" required /> 5'7"</label>
+                <label><input type="radio" name="height" value="5'8" /> 5'8"</label>
+                <label><input type="radio" name="height" value="5'9" /> 5'9"</label>
+                <label><input type="radio" name="height" value="5'10" /> 5'10"</label>
+            </fieldset>
+
+            <button type="submit">Submit</button>
+            <p class="quiz-result" id="quiz-result" role="status" aria-live="polite"></p>
+        </form>
+    </main>
+
+    <script src="scripts/quiz.js" defer></script>
+    <footer>
+        This Website is designed and created by Ben-jammin 2026
+        <br />
+        Reach me at ben10.koffeh@gmail.com
+    </footer>
+</body>
+
+</html>

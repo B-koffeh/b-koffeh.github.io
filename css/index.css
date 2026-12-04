@@ -1,0 +1,327 @@
+/* Styles for the Final Project */
+@charset "UTF-8";
+
+body  {
+    min-height: 80vh;
+    background:
+    radial-gradient(ellipse at top     left, rgb(18, 35, 65)  25% , transparent 100%), 
+    radial-gradient(ellipse at bottom  left, rgb(224 86 63)  13% , transparent 50%),
+    radial-gradient(ellipse at top    right, rgb(224 86 63) 9% , transparent 40%),
+    radial-gradient(ellipse at bottom right, rgb(93, 13, 146)  30% , transparent 120%),
+
+    radial-gradient(ellipse at center right, rgb(94, 48, 27) 20% , transparent 100% ),
+    radial-gradient(ellipse at center bottom, rgb(94, 48, 27) 20% , transparent 100% ),
+    radial-gradient(ellipse at center left, rgb(141, 85, 59) 9% , transparent 100% );
+  background-attachment:fixed;
+  margin: 0;
+}
+
+.black-section {
+  background-color: black;
+  color: white;
+  width: 100%;
+  position: relative;
+   display: flex;
+  justify-content: center; 
+  align-items: flex-start;
+  box-sizing: border-box;
+  padding-top: 6vh; 
+}
+
+.description1 {
+  font-size: 1.5rem;
+  line-height: 1.5;
+  max-width: 900px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.soccer-page {
+  background-image: url("../images/soccer-background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.soccer-page .navbar a {
+  color: white;
+}
+
+.soccer-page .navbar a:hover,
+.soccer-page .navbar a:focus,
+.soccer-page .navbar a:focus-visible {
+  color: white;
+}
+
+.soccer-page .number,
+.soccer-page #title {
+  color: white;
+}
+
+.soccer-page .description {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 900px;
+  margin: 16px auto;
+  padding: 0 16px;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+.soccer-photo {
+  width: 100%;
+  max-width: 900px;
+  margin: 24px auto 80px;
+}
+
+.soccer-team-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 65vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.corner-image {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 220px;
+  height: auto;
+  z-index: 10;
+}
+
+.corner-image,
+.corner-image2,
+.real-madrid-logo {
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 240ms ease, filter 240ms ease, box-shadow 240ms ease;
+}
+
+.corner-image:hover,
+.corner-image2:hover,
+.real-madrid-logo:hover,
+.corner-image:focus-visible,
+.corner-image2:focus-visible,
+.real-madrid-logo:focus-visible {
+  filter: brightness(1.08);
+  transform: translateY(-6px) scale(1.04);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+  outline: none;
+}
+
+.real-madrid-logo {
+  position: fixed;
+  left: 20px;
+  bottom: 65px;
+  width: 220px;
+  height: auto;
+  z-index: 10;
+}
+
+.form-wrapper {
+  box-sizing: border-box;
+  width: min(680px, calc(100% - 32px));
+  margin: 40px auto 10vh;
+  padding-bottom: 24px;
+}
+
+.quiz-card {
+  overflow: hidden;
+  border-radius: 8px;
+  background: #f8f7fc;
+  color: #202124;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+.quiz-header {
+  padding: 24px;
+  border-top: 10px solid #673ab7;
+  border-bottom: 1px solid #dadce0;
+  background: white;
+}
+
+.quiz-header h1 {
+  margin: 0 0 8px;
+  font-size: 1.8rem;
+}
+
+.quiz-header p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.shows-table-card {
+  margin-bottom: 16px;
+  padding: 20px 24px 24px;
+  overflow-x: auto;
+  border-radius: 8px;
+  background: #f8f7fc;
+  color: #202124;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+.shows-table-card h2 {
+  margin: 0 0 16px;
+  font-size: 1.8rem;
+}
+
+.shows-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background: white;
+  text-align: left;
+}
+
+.shows-table th,
+.shows-table td {
+  padding: 10px;
+  border: 1px solid #dadce0;
+  text-align: center;
+  vertical-align: middle;
+  overflow-wrap: break-word;
+}
+
+.shows-table th {
+  background: #673ab7;
+  color: white;
+}
+
+.shows-table th:nth-child(1),
+.shows-table td:nth-child(1) {
+  width: 12%;
+}
+
+.shows-table tbody tr:nth-child(even) {
+  background: #f3f1f8;
+}
+
+.shows-table tfoot td {
+  background: #eeeaf7;
+  text-align: center;
+  font-weight: 600;
+}
+
+.quiz-question {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0;
+  padding: 20px 24px;
+  border: 0;
+  background: white;
+}
+
+.quiz-question legend {
+  padding: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.quiz-question label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.quiz-question input {
+  accent-color: #673ab7;
+}
+
+.quiz-card button {
+  margin: 4px 24px 0;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 4px;
+  background: #673ab7;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.quiz-card button:hover {
+  background: #512da8;
+}
+
+.quiz-result {
+  min-height: 1.5em;
+  margin: 16px 24px 24px;
+  font-weight: 600;
+}
+
+footer {
+  min-height:  5vh;
+  background-color: rgb(255, 254, 230);
+  color: white;
+  font-family: nexa;
+  font-size: .7em;
+  color: black;
+  text-align: center;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  font-weight: 80;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 600px) {
+  body,
+  .soccer-page {
+    background-attachment: scroll;
+  }
+
+  .black-section {
+    padding: 32px 0;
+  }
+
+  .description1 {
+    font-size: 1.1rem;
+    padding: 0 16px;
+  }
+
+  .corner-image,
+  .corner-image2,
+  .real-madrid-logo {
+    position: static;
+    display: block;
+    width: calc(100% - 32px);
+    max-width: 220px;
+    height: auto;
+    margin: 20px auto;
+  }
+
+  .soccer-page .title {
+    padding: 0 16px;
+    text-align: center;
+  }
+
+  .soccer-page .number {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .soccer-page .description {
+    font-size: 1.2rem;
+  }
+
+  footer {
+    position: static;
+    width: auto;
+    min-height: 0;
+    padding: 12px;
+  }
+}
